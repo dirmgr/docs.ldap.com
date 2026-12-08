@@ -329,5 +329,5 @@ Examples
   specified file.
 
     collect-support-data \
-         --decrypt support-data-ds-inst1-20261027220132.887Z-zip-encrypted \
+         --decrypt support-data-ds-inst1-20261203144352.642Z-zip-encrypted \
          --passphraseFile encryption-passphrase.txt
